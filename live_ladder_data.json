@@ -139,7 +139,7 @@
     {
       "tkr": "SWIGGY",
       "name": "Swiggy Ltd.",
-      "rank": 139,
+      "rank": 140,
       "reasons": [
         "net losses in 3/3 of last fiscal years",
         "interest coverage -19.77x (EBIT/interest, FY2026-03-31)"
@@ -156,7 +156,7 @@
       "held": true,
       "tag": null,
       "w_target_pct": 5.2,
-      "w_now_pct": NaN
+      "w_now_pct": 8.27
     },
     {
       "tkr": "AUROPHARMA",
@@ -167,7 +167,7 @@
       "held": true,
       "tag": null,
       "w_target_pct": 2.82,
-      "w_now_pct": NaN
+      "w_now_pct": 3.21
     },
     {
       "tkr": "FEDERALBNK",
@@ -178,7 +178,7 @@
       "held": true,
       "tag": null,
       "w_target_pct": 4.15,
-      "w_now_pct": NaN
+      "w_now_pct": 4.49
     },
     {
       "tkr": "MCX",
@@ -189,7 +189,7 @@
       "held": true,
       "tag": null,
       "w_target_pct": 3.78,
-      "w_now_pct": NaN
+      "w_now_pct": 5.02
     },
     {
       "tkr": "IPCALAB",
@@ -211,7 +211,7 @@
       "held": true,
       "tag": null,
       "w_target_pct": 4.54,
-      "w_now_pct": NaN
+      "w_now_pct": 4.67
     },
     {
       "tkr": "AJANTPHARM",
@@ -233,7 +233,7 @@
       "held": true,
       "tag": null,
       "w_target_pct": 7.43,
-      "w_now_pct": NaN
+      "w_now_pct": 6.97
     },
     {
       "tkr": "APARINDS",
@@ -244,7 +244,7 @@
       "held": true,
       "tag": null,
       "w_target_pct": 2.39,
-      "w_now_pct": NaN
+      "w_now_pct": 2.38
     },
     {
       "tkr": "MAHABANK",
@@ -255,7 +255,7 @@
       "held": true,
       "tag": null,
       "w_target_pct": 2.99,
-      "w_now_pct": NaN
+      "w_now_pct": 3.51
     },
     {
       "tkr": "RADICO",
@@ -266,7 +266,7 @@
       "held": true,
       "tag": null,
       "w_target_pct": 2.08,
-      "w_now_pct": NaN
+      "w_now_pct": 2.34
     },
     {
       "tkr": "BHARATFORG",
@@ -277,7 +277,7 @@
       "held": true,
       "tag": null,
       "w_target_pct": 4.09,
-      "w_now_pct": NaN
+      "w_now_pct": 3.37
     },
     {
       "tkr": "NYKAA",
@@ -288,7 +288,7 @@
       "held": true,
       "tag": null,
       "w_target_pct": 3.26,
-      "w_now_pct": NaN
+      "w_now_pct": 3.49
     },
     {
       "tkr": "LLOYDSME",
@@ -310,7 +310,7 @@
       "held": true,
       "tag": null,
       "w_target_pct": 2.38,
-      "w_now_pct": NaN
+      "w_now_pct": 2.32
     },
     {
       "tkr": "GLENMARK",
@@ -321,7 +321,7 @@
       "held": true,
       "tag": null,
       "w_target_pct": 2.09,
-      "w_now_pct": NaN
+      "w_now_pct": 2.54
     },
     {
       "tkr": "NATIONALUM",
@@ -332,7 +332,7 @@
       "held": true,
       "tag": null,
       "w_target_pct": 3.94,
-      "w_now_pct": NaN
+      "w_now_pct": 3.29
     },
     {
       "tkr": "GVT&D",
@@ -343,7 +343,7 @@
       "held": true,
       "tag": null,
       "w_target_pct": 5.68,
-      "w_now_pct": NaN
+      "w_now_pct": 5.25
     },
     {
       "tkr": "APLAPOLLO",
@@ -365,7 +365,7 @@
       "held": true,
       "tag": null,
       "w_target_pct": 4.25,
-      "w_now_pct": NaN
+      "w_now_pct": 4.41
     },
     {
       "tkr": "ANTHEM",
@@ -420,7 +420,7 @@
       "held": true,
       "tag": null,
       "w_target_pct": 4.3,
-      "w_now_pct": NaN
+      "w_now_pct": 4.32
     },
     {
       "tkr": "IDEA",
@@ -453,7 +453,7 @@
       "held": true,
       "tag": null,
       "w_target_pct": 3.34,
-      "w_now_pct": NaN
+      "w_now_pct": 3.61
     },
     {
       "tkr": "PHOENIXLTD",
@@ -508,7 +508,7 @@
       "held": true,
       "tag": null,
       "w_target_pct": 1.36,
-      "w_now_pct": NaN
+      "w_now_pct": 0.95
     },
     {
       "tkr": "JSWINFRA",
@@ -541,7 +541,7 @@
       "held": true,
       "tag": null,
       "w_target_pct": 3.67,
-      "w_now_pct": NaN
+      "w_now_pct": 4.01
     },
     {
       "tkr": "NAM-INDIA",
@@ -552,7 +552,7 @@
       "held": true,
       "tag": "at_risk",
       "w_target_pct": 2.92,
-      "w_now_pct": NaN
+      "w_now_pct": 2.52
     },
     {
       "tkr": "INDUSTOWER",
@@ -574,7 +574,7 @@
       "held": true,
       "tag": "at_risk",
       "w_target_pct": 2.95,
-      "w_now_pct": NaN
+      "w_now_pct": 2.82
     },
     {
       "tkr": "LUPIN",
@@ -607,7 +607,7 @@
       "held": true,
       "tag": "at_risk",
       "w_target_pct": 5.93,
-      "w_now_pct": NaN
+      "w_now_pct": 4.57
     },
     {
       "tkr": "LTTS",
@@ -662,7 +662,7 @@
       "held": true,
       "tag": "at_risk",
       "w_target_pct": 2.42,
-      "w_now_pct": NaN
+      "w_now_pct": 2.26
     },
     {
       "tkr": "BANKINDIA",
@@ -706,7 +706,7 @@
       "held": true,
       "tag": "at_risk",
       "w_target_pct": 1.5,
-      "w_now_pct": NaN
+      "w_now_pct": 0.91
     },
     {
       "tkr": "KEI",
@@ -717,7 +717,7 @@
       "held": true,
       "tag": "at_risk",
       "w_target_pct": 1.74,
-      "w_now_pct": NaN
+      "w_now_pct": 1.26
     },
     {
       "tkr": "NMDC",
@@ -728,7 +728,7 @@
       "held": true,
       "tag": "at_risk",
       "w_target_pct": 2.24,
-      "w_now_pct": NaN
+      "w_now_pct": 1.77
     },
     {
       "tkr": "LTF",
@@ -739,7 +739,7 @@
       "held": true,
       "tag": "at_risk",
       "w_target_pct": 2.99,
-      "w_now_pct": NaN
+      "w_now_pct": 2.57
     },
     {
       "tkr": "NLCINDIA",
@@ -750,7 +750,7 @@
       "held": true,
       "tag": "at_risk",
       "w_target_pct": 1.24,
-      "w_now_pct": NaN
+      "w_now_pct": 0.95
     },
     {
       "tkr": "FORTIS",
@@ -761,7 +761,7 @@
       "held": true,
       "tag": "at_risk",
       "w_target_pct": 2.32,
-      "w_now_pct": NaN
+      "w_now_pct": 1.96
     }
   ]
 }
