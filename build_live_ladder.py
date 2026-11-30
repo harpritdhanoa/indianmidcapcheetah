@@ -46,6 +46,10 @@ try:
     _ah = json.load(open('actual_holdings.json'))
     _an = json.load(open('actual_nav.json'))
     _now_by_tkr = {h['tkr']: h for h in _an.get('holdings_now', [])}
+    try:
+        _realised = round(sum(c.get('realised_pnl', 0) for c in json.load(open('actual_churns.json'))), 2)
+    except FileNotFoundError:
+        _realised = 0
     _holdings = []
     for h in _ah['holdings']:
         h = dict(h)
@@ -59,7 +63,9 @@ try:
         'dates': _an['dates'],
         'value': _an['value'],
         'n_holdings': _ah['n_holdings'],
+        'book_date': _ah['entry_date'],
         'holdings': _holdings,
+        'realised_pnl': _realised,
     }
 except FileNotFoundError:
     pass
@@ -319,9 +325,9 @@ document.getElementById('s-nextrebal').textContent = DATA.next_rebalance;
 document.getElementById('rebalDesc').textContent =
   `This runs the real selection rule (top 30, 20% buffer) against today's ranks, using your actual 30 holdings as the starting point — not a hypothetical. The next scheduled rebalance (semi-annual, last trading day of May/November) is ${DATA.next_rebalance}.`;
 document.getElementById('ladderCallout').textContent =
-  `Δ columns show rank change vs. 1 week ago and 1 month ago. Positive = climbing (moving toward #1). Weight columns: "Target" = each holding's actual entry weight (bought ${DATA.last_churn}); "Now" = exact current weight from real share counts × today's close, renormalized across the 30 positions — i.e. what the position is actually worth today, not what it was sized to. Challengers and screened-out names carry no weight (not held).`;
+  `Δ columns show rank change vs. 1 week ago and 1 month ago. Positive = climbing (moving toward #1). Weight columns: "Target" = each holding's actual weight just after the last trade date (${DATA.last_churn}); "Now" = exact current weight from real share counts × today's close, renormalized across the 30 positions — i.e. what the position is actually worth today, not what it was sized to. Challengers and screened-out names carry no weight (not held).`;
 document.getElementById('footerNote').textContent =
-  `Portfolio = your actual holdings, bought ${DATA.last_churn}. Simulation uses the same 12-1 momentum score, buffer, and selection rule as the semi-annual backtest, with a permanent quality screen applied ahead of ranking. Not investment advice.`;
+  `Portfolio = your actual holdings as of the ${DATA.last_churn} trades. Simulation uses the same 12-1 momentum score, buffer, and selection rule as the semi-annual backtest, with a permanent quality screen applied ahead of ranking. Not investment advice.`;
 document.getElementById('s-atrisk').textContent = DATA.dropped_today.length;
 
 const dropTkrs = new Set(DATA.dropped_today.map(r => r.tkr));
@@ -350,7 +356,8 @@ if (DATA.actual) {
   document.getElementById('actualPanel').style.display = '';
   document.getElementById('actualLegend').style.display = '';
   document.getElementById('actualDesc').textContent =
-    `Funded ${fmtDateLabel(A.entry_date)} — marked to market daily on real closes, alongside the paper strategy and Nifty Midcap 150 above.`;
+    `Funded ${fmtDateLabel(A.entry_date)} — marked to market daily on real closes, alongside the paper strategy and Nifty Midcap 150 above.`
+    + (A.book_date !== A.entry_date ? ` Last rebalanced ${fmtDateLabel(A.book_date)}. Value and return include the ₹${Math.abs(Math.round(A.realised_pnl)).toLocaleString('en-IN')} ${A.realised_pnl < 0 ? 'loss' : 'gain'} already realised on sales and any uninvested cash, before trading charges. "Profit %" below is on shares still held, against their average cost.` : '');
   document.getElementById('a-cost').textContent = '₹' + (A.cost_basis / 100000).toFixed(2) + 'L';
   const lastVal = A.value[A.value.length - 1];
   document.getElementById('a-value').textContent = '₹' + (lastVal / 100000).toFixed(2) + 'L';
@@ -359,7 +366,9 @@ if (DATA.actual) {
   retEl.textContent = (ret >= 0 ? '+' : '') + ret.toFixed(2) + '%';
   retEl.classList.add(ret > 0 ? 'up' : (ret < 0 ? 'down' : 'flat'));
   document.getElementById('a-holdings').textContent = A.n_holdings;
-  document.getElementById('holdingsTitle').textContent = `Holdings as bought — ${fmtDateLabel(A.entry_date)}`;
+  document.getElementById('holdingsTitle').textContent = A.book_date !== A.entry_date
+    ? `Current holdings — after the ${fmtDateLabel(A.book_date)} rebalance`
+    : `Holdings as bought — ${fmtDateLabel(A.entry_date)}`;
 
   // Sortable holdings table: click a header to sort by it (toggles asc/desc); shift-click
   // adds it as an additional sort key so ties break on a second (or third, ...) column.

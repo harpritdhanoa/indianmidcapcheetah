@@ -4,7 +4,9 @@ from the entry date forward. Additive step: does NOT touch any existing builder.
 
 Churn-log aware by design so future rebalances are a data append, not a code change:
 - If actual_churns.json exists, it is an append-only list of dated books:
-    [ {"churn_date":"YYYY-MM-DD","holdings":[{"tkr","qty","avg_price"}],"cash_in":0,"cash_out":0}, ... ]
+    [ {"churn_date":"YYYY-MM-DD","holdings":[{"tkr","qty","avg_price"}],"cash":0,"cash_in":0,"cash_out":0}, ... ]
+  "cash" is uninvested money left in the pot after that churn; it counts towards value.
+  Money added or withdrawn (cash_in / cash_out) is not modelled yet, so it aborts.
 - Otherwise it falls back to the single entry in actual_holdings.json.
 
 Between churn dates, value(t) = Σ held-lots · close(t). At each churn date the lot set
@@ -35,6 +37,10 @@ churns = sorted(churns, key=lambda c: c['churn_date'])
 entry_date = churns[0]['churn_date']
 cost_basis = round(sum(x['qty'] * x['avg_price'] for x in churns[0]['holdings']), 2)
 
+# external flows would show up as fake profit/loss in a plain value series
+if any(c.get('cash_in') or c.get('cash_out') for c in churns):
+    sys.exit(f"ABORT: cash_in/cash_out not modelled yet; leaving {OUT} untouched.")
+
 # validate tickers exist
 for c in churns:
     for x in c['holdings']:
@@ -50,7 +56,7 @@ for d in dates:
     while ci + 1 < len(churns) and d >= pd.Timestamp(churns[ci + 1]['churn_date']):
         ci += 1
     lots = churns[ci]['holdings']
-    v = 0.0
+    v = float(churns[ci].get('cash', 0))
     for x in lots:
         p = px.loc[d, x['tkr'] + '.NS']
         if pd.isna(p):

@@ -1,247 +1,219 @@
 {
-  "entry_date": "2026-07-15",
-  "label": "Live entry \u2014 Midcap Cheetah actual portfolio funded",
-  "source": "Zerodha orders.csv (executed 2026-07-15 09:31, all COMPLETE)",
-  "total_cost": 1774118.73,
-  "sell_proceeds": 1302981.2,
-  "fresh_cash_added": 471137.53,
+  "entry_date": "2026-11-30",
+  "label": "Midcap Cheetah actual portfolio after the 30 Nov 2026 rebalance",
+  "source": "Zerodha fills read via Kite on 2026-11-30 (15 sells, 17 buys, all COMPLETE)",
+  "total_cost": 1697651.1,
   "n_holdings": 30,
   "holdings": [
     {
-      "tkr": "POWERINDIA",
-      "qty": 4,
-      "avg_price": 32953.75,
-      "cost": 131815.0,
-      "weight_pct": 7.43
-    },
-    {
-      "tkr": "POLYCAB",
-      "qty": 11,
-      "avg_price": 9567.32,
-      "cost": 105240.52,
-      "weight_pct": 5.932
-    },
-    {
-      "tkr": "GVT&D",
-      "qty": 22,
-      "avg_price": 4584.1,
-      "cost": 100850.2,
-      "weight_pct": 5.685
-    },
-    {
       "tkr": "LAURUSLABS",
-      "qty": 59,
-      "avg_price": 1564.7,
-      "cost": 92317.3,
-      "weight_pct": 5.204
+      "qty": 61,
+      "avg_price": 1595.32623,
+      "cost": 97314.9,
+      "weight_pct": 8.47
     },
     {
       "tkr": "BHEL",
-      "qty": 198,
-      "avg_price": 406.43,
-      "cost": 80473.14,
-      "weight_pct": 4.536
+      "qty": 265,
+      "avg_price": 412.692604,
+      "cost": 109363.54,
+      "weight_pct": 6.35
     },
     {
-      "tkr": "ABCAPITAL",
-      "qty": 188,
-      "avg_price": 405.7,
-      "cost": 76271.6,
-      "weight_pct": 4.299
+      "tkr": "AUROPHARMA",
+      "qty": 61,
+      "avg_price": 1677.506557,
+      "cost": 102327.9,
+      "weight_pct": 6.11
     },
     {
       "tkr": "BSE",
-      "qty": 20,
-      "avg_price": 3773.98,
-      "cost": 75479.6,
-      "weight_pct": 4.254
-    },
-    {
-      "tkr": "FEDERALBNK",
-      "qty": 223,
-      "avg_price": 330.15,
-      "cost": 73623.45,
-      "weight_pct": 4.15
-    },
-    {
-      "tkr": "BHARATFORG",
-      "qty": 34,
-      "avg_price": 2135.72,
-      "cost": 72614.48,
-      "weight_pct": 4.093
-    },
-    {
-      "tkr": "NATIONALUM",
-      "qty": 193,
-      "avg_price": 362.6,
-      "cost": 69981.8,
-      "weight_pct": 3.945
+      "qty": 26,
+      "avg_price": 3822.561538,
+      "cost": 99386.6,
+      "weight_pct": 5.75
     },
     {
       "tkr": "MCX",
-      "qty": 23,
-      "avg_price": 2914.97,
-      "cost": 67044.31,
-      "weight_pct": 3.779
+      "qty": 26,
+      "avg_price": 3035.585,
+      "cost": 78925.21,
+      "weight_pct": 5.72
     },
     {
-      "tkr": "INDIANB",
-      "qty": 77,
-      "avg_price": 846.6,
-      "cost": 65188.2,
-      "weight_pct": 3.674
+      "tkr": "POWERINDIA",
+      "qty": 3,
+      "avg_price": 32953.75,
+      "cost": 98861.25,
+      "weight_pct": 5.28
+    },
+    {
+      "tkr": "FEDERALBNK",
+      "qty": 237,
+      "avg_price": 332.13481,
+      "cost": 78715.95,
+      "weight_pct": 4.79
+    },
+    {
+      "tkr": "NYKAA",
+      "qty": 215,
+      "avg_price": 329.714419,
+      "cost": 70888.6,
+      "weight_pct": 4.24
     },
     {
       "tkr": "MARICO",
       "qty": 70,
       "avg_price": 846.59,
       "cost": 59261.3,
-      "weight_pct": 3.34
-    },
-    {
-      "tkr": "NYKAA",
-      "qty": 178,
-      "avg_price": 324.5,
-      "cost": 57761.0,
-      "weight_pct": 3.256
-    },
-    {
-      "tkr": "LTF",
-      "qty": 166,
-      "avg_price": 319.6,
-      "cost": 53053.6,
-      "weight_pct": 2.99
+      "weight_pct": 3.6
     },
     {
       "tkr": "MAHABANK",
       "qty": 655,
       "avg_price": 80.96,
       "cost": 53028.8,
-      "weight_pct": 2.989
+      "weight_pct": 3.57
     },
     {
-      "tkr": "ASHOKLEY",
-      "qty": 333,
-      "avg_price": 157.14,
-      "cost": 52327.62,
-      "weight_pct": 2.949
+      "tkr": "BHARATFORG",
+      "qty": 34,
+      "avg_price": 2135.72,
+      "cost": 72614.48,
+      "weight_pct": 3.48
     },
     {
-      "tkr": "NAM-INDIA",
-      "qty": 43,
-      "avg_price": 1205.61,
-      "cost": 51841.23,
-      "weight_pct": 2.922
+      "tkr": "GVT&D",
+      "qty": 14,
+      "avg_price": 4584.1,
+      "cost": 64177.4,
+      "weight_pct": 3.42
     },
     {
-      "tkr": "AUROPHARMA",
-      "qty": 32,
-      "avg_price": 1562.6,
-      "cost": 50003.2,
-      "weight_pct": 2.818
+      "tkr": "LLOYDSME",
+      "qty": 39,
+      "avg_price": 1540.707692,
+      "cost": 60087.6,
+      "weight_pct": 3.34
     },
     {
-      "tkr": "AUBANK",
-      "qty": 41,
-      "avg_price": 1047.5,
-      "cost": 42947.5,
-      "weight_pct": 2.421
+      "tkr": "ABCAPITAL",
+      "qty": 136,
+      "avg_price": 405.7,
+      "cost": 55175.2,
+      "weight_pct": 3.14
     },
     {
-      "tkr": "APARINDS",
-      "qty": 3,
-      "avg_price": 14142.0,
-      "cost": 42426.0,
-      "weight_pct": 2.391
+      "tkr": "OFSS",
+      "qty": 5,
+      "avg_price": 9511.0,
+      "cost": 47555.0,
+      "weight_pct": 2.64
     },
     {
-      "tkr": "SAIL",
-      "qty": 253,
-      "avg_price": 166.8,
-      "cost": 42200.4,
-      "weight_pct": 2.379
-    },
-    {
-      "tkr": "FORTIS",
-      "qty": 42,
-      "avg_price": 979.4,
-      "cost": 41134.8,
-      "weight_pct": 2.319
-    },
-    {
-      "tkr": "NMDC",
-      "qty": 466,
-      "avg_price": 85.16,
-      "cost": 39684.56,
-      "weight_pct": 2.237
+      "tkr": "RADICO",
+      "qty": 10,
+      "avg_price": 4166.2,
+      "cost": 41662.0,
+      "weight_pct": 2.62
     },
     {
       "tkr": "GLENMARK",
       "qty": 16,
       "avg_price": 2313.2,
       "cost": 37011.2,
-      "weight_pct": 2.086
+      "weight_pct": 2.49
     },
     {
-      "tkr": "RADICO",
-      "qty": 9,
-      "avg_price": 4104.1,
-      "cost": 36936.9,
-      "weight_pct": 2.082
+      "tkr": "APARINDS",
+      "qty": 3,
+      "avg_price": 14142.0,
+      "cost": 42426.0,
+      "weight_pct": 2.37
     },
     {
-      "tkr": "KEI",
+      "tkr": "COFORGE",
+      "qty": 21,
+      "avg_price": 2022.9,
+      "cost": 42480.9,
+      "weight_pct": 2.36
+    },
+    {
+      "tkr": "IPCALAB",
+      "qty": 24,
+      "avg_price": 1744.233333,
+      "cost": 41861.6,
+      "weight_pct": 2.33
+    },
+    {
+      "tkr": "SAIL",
+      "qty": 253,
+      "avg_price": 166.8,
+      "cost": 42200.4,
+      "weight_pct": 2.29
+    },
+    {
+      "tkr": "PHOENIXLTD",
+      "qty": 18,
+      "avg_price": 2269.6,
+      "cost": 40852.8,
+      "weight_pct": 2.27
+    },
+    {
+      "tkr": "ASHOKLEY",
+      "qty": 245,
+      "avg_price": 157.14,
+      "cost": 38499.3,
+      "weight_pct": 2.07
+    },
+    {
+      "tkr": "AJANTPHARM",
+      "qty": 11,
+      "avg_price": 3365.127273,
+      "cost": 37016.4,
+      "weight_pct": 2.06
+    },
+    {
+      "tkr": "NATIONALUM",
+      "qty": 121,
+      "avg_price": 362.6,
+      "cost": 43874.6,
+      "weight_pct": 2.03
+    },
+    {
+      "tkr": "ANTHEM",
+      "qty": 30,
+      "avg_price": 1021.95,
+      "cost": 30658.5,
+      "weight_pct": 1.7
+    },
+    {
+      "tkr": "FLUOROCHEM",
       "qty": 6,
-      "avg_price": 5136.67,
-      "cost": 30820.02,
-      "weight_pct": 1.737
+      "avg_price": 4941.2,
+      "cost": 29647.2,
+      "weight_pct": 1.65
     },
     {
-      "tkr": "THERMAX",
-      "qty": 6,
-      "avg_price": 4449.0,
-      "cost": 26694.0,
-      "weight_pct": 1.505
+      "tkr": "NAM-INDIA",
+      "qty": 27,
+      "avg_price": 1205.61,
+      "cost": 32551.47,
+      "weight_pct": 1.54
+    },
+    {
+      "tkr": "APLAPOLLO",
+      "qty": 16,
+      "avg_price": 1567.5,
+      "cost": 25080.0,
+      "weight_pct": 1.39
     },
     {
       "tkr": "AIAENG",
       "qty": 5,
       "avg_price": 4829.0,
       "cost": 24145.0,
-      "weight_pct": 1.361
-    },
-    {
-      "tkr": "NLCINDIA",
-      "qty": 72,
-      "avg_price": 304.75,
-      "cost": 21942.0,
-      "weight_pct": 1.237
-    }
-  ],
-  "funded_by_sells": [
-    {
-      "tkr": "HAVELLS",
-      "qty": 176,
-      "avg_price": 1191.78,
-      "cost": 209753.28
-    },
-    {
-      "tkr": "DMART",
-      "qty": 82,
-      "avg_price": 3906.64,
-      "cost": 320344.48
-    },
-    {
-      "tkr": "TATACONSUM",
-      "qty": 312,
-      "avg_price": 1092.45,
-      "cost": 340844.4
-    },
-    {
-      "tkr": "TITAN",
-      "qty": 94,
-      "avg_price": 4596.16,
-      "cost": 432039.04
+      "weight_pct": 0.93
     }
   ]
 }

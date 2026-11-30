@@ -1,0 +1,321 @@
+[
+  {
+    "churn_date": "2026-07-15",
+    "note": "Initial funding",
+    "holdings": [
+      {
+        "tkr": "POWERINDIA",
+        "qty": 4,
+        "avg_price": 32953.75
+      },
+      {
+        "tkr": "POLYCAB",
+        "qty": 11,
+        "avg_price": 9567.32
+      },
+      {
+        "tkr": "GVT&D",
+        "qty": 22,
+        "avg_price": 4584.1
+      },
+      {
+        "tkr": "LAURUSLABS",
+        "qty": 59,
+        "avg_price": 1564.7
+      },
+      {
+        "tkr": "BHEL",
+        "qty": 198,
+        "avg_price": 406.43
+      },
+      {
+        "tkr": "ABCAPITAL",
+        "qty": 188,
+        "avg_price": 405.7
+      },
+      {
+        "tkr": "BSE",
+        "qty": 20,
+        "avg_price": 3773.98
+      },
+      {
+        "tkr": "FEDERALBNK",
+        "qty": 223,
+        "avg_price": 330.15
+      },
+      {
+        "tkr": "BHARATFORG",
+        "qty": 34,
+        "avg_price": 2135.72
+      },
+      {
+        "tkr": "NATIONALUM",
+        "qty": 193,
+        "avg_price": 362.6
+      },
+      {
+        "tkr": "MCX",
+        "qty": 23,
+        "avg_price": 2914.97
+      },
+      {
+        "tkr": "INDIANB",
+        "qty": 77,
+        "avg_price": 846.6
+      },
+      {
+        "tkr": "MARICO",
+        "qty": 70,
+        "avg_price": 846.59
+      },
+      {
+        "tkr": "NYKAA",
+        "qty": 178,
+        "avg_price": 324.5
+      },
+      {
+        "tkr": "LTF",
+        "qty": 166,
+        "avg_price": 319.6
+      },
+      {
+        "tkr": "MAHABANK",
+        "qty": 655,
+        "avg_price": 80.96
+      },
+      {
+        "tkr": "ASHOKLEY",
+        "qty": 333,
+        "avg_price": 157.14
+      },
+      {
+        "tkr": "NAM-INDIA",
+        "qty": 43,
+        "avg_price": 1205.61
+      },
+      {
+        "tkr": "AUROPHARMA",
+        "qty": 32,
+        "avg_price": 1562.6
+      },
+      {
+        "tkr": "AUBANK",
+        "qty": 41,
+        "avg_price": 1047.5
+      },
+      {
+        "tkr": "APARINDS",
+        "qty": 3,
+        "avg_price": 14142.0
+      },
+      {
+        "tkr": "SAIL",
+        "qty": 253,
+        "avg_price": 166.8
+      },
+      {
+        "tkr": "FORTIS",
+        "qty": 42,
+        "avg_price": 979.4
+      },
+      {
+        "tkr": "NMDC",
+        "qty": 466,
+        "avg_price": 85.16
+      },
+      {
+        "tkr": "GLENMARK",
+        "qty": 16,
+        "avg_price": 2313.2
+      },
+      {
+        "tkr": "RADICO",
+        "qty": 9,
+        "avg_price": 4104.1
+      },
+      {
+        "tkr": "KEI",
+        "qty": 6,
+        "avg_price": 5136.67
+      },
+      {
+        "tkr": "THERMAX",
+        "qty": 6,
+        "avg_price": 4449.0
+      },
+      {
+        "tkr": "AIAENG",
+        "qty": 5,
+        "avg_price": 4829.0
+      },
+      {
+        "tkr": "NLCINDIA",
+        "qty": 72,
+        "avg_price": 304.75
+      }
+    ],
+    "cash": 0,
+    "cash_in": 0,
+    "cash_out": 0
+  },
+  {
+    "churn_date": "2026-11-30",
+    "note": "Semi-annual rebalance. Cash is sale proceeds minus buys, before trading charges.",
+    "holdings": [
+      {
+        "tkr": "LAURUSLABS",
+        "qty": 61,
+        "avg_price": 1595.32623
+      },
+      {
+        "tkr": "BHEL",
+        "qty": 265,
+        "avg_price": 412.692604
+      },
+      {
+        "tkr": "AUROPHARMA",
+        "qty": 61,
+        "avg_price": 1677.506557
+      },
+      {
+        "tkr": "BSE",
+        "qty": 26,
+        "avg_price": 3822.561538
+      },
+      {
+        "tkr": "MCX",
+        "qty": 26,
+        "avg_price": 3035.585
+      },
+      {
+        "tkr": "POWERINDIA",
+        "qty": 3,
+        "avg_price": 32953.75
+      },
+      {
+        "tkr": "FEDERALBNK",
+        "qty": 237,
+        "avg_price": 332.13481
+      },
+      {
+        "tkr": "NYKAA",
+        "qty": 215,
+        "avg_price": 329.714419
+      },
+      {
+        "tkr": "MARICO",
+        "qty": 70,
+        "avg_price": 846.59
+      },
+      {
+        "tkr": "MAHABANK",
+        "qty": 655,
+        "avg_price": 80.96
+      },
+      {
+        "tkr": "BHARATFORG",
+        "qty": 34,
+        "avg_price": 2135.72
+      },
+      {
+        "tkr": "GVT&D",
+        "qty": 14,
+        "avg_price": 4584.1
+      },
+      {
+        "tkr": "LLOYDSME",
+        "qty": 39,
+        "avg_price": 1540.707692
+      },
+      {
+        "tkr": "ABCAPITAL",
+        "qty": 136,
+        "avg_price": 405.7
+      },
+      {
+        "tkr": "OFSS",
+        "qty": 5,
+        "avg_price": 9511.0
+      },
+      {
+        "tkr": "RADICO",
+        "qty": 10,
+        "avg_price": 4166.2
+      },
+      {
+        "tkr": "GLENMARK",
+        "qty": 16,
+        "avg_price": 2313.2
+      },
+      {
+        "tkr": "APARINDS",
+        "qty": 3,
+        "avg_price": 14142.0
+      },
+      {
+        "tkr": "COFORGE",
+        "qty": 21,
+        "avg_price": 2022.9
+      },
+      {
+        "tkr": "IPCALAB",
+        "qty": 24,
+        "avg_price": 1744.233333
+      },
+      {
+        "tkr": "SAIL",
+        "qty": 253,
+        "avg_price": 166.8
+      },
+      {
+        "tkr": "PHOENIXLTD",
+        "qty": 18,
+        "avg_price": 2269.6
+      },
+      {
+        "tkr": "ASHOKLEY",
+        "qty": 245,
+        "avg_price": 157.14
+      },
+      {
+        "tkr": "AJANTPHARM",
+        "qty": 11,
+        "avg_price": 3365.127273
+      },
+      {
+        "tkr": "NATIONALUM",
+        "qty": 121,
+        "avg_price": 362.6
+      },
+      {
+        "tkr": "ANTHEM",
+        "qty": 30,
+        "avg_price": 1021.95
+      },
+      {
+        "tkr": "FLUOROCHEM",
+        "qty": 6,
+        "avg_price": 4941.2
+      },
+      {
+        "tkr": "NAM-INDIA",
+        "qty": 27,
+        "avg_price": 1205.61
+      },
+      {
+        "tkr": "APLAPOLLO",
+        "qty": 16,
+        "avg_price": 1567.5
+      },
+      {
+        "tkr": "AIAENG",
+        "qty": 5,
+        "avg_price": 4829.0
+      }
+    ],
+    "cash": 4101.04,
+    "cash_in": 0,
+    "cash_out": 0,
+    "realised_pnl": -72366.59
+  }
+]
