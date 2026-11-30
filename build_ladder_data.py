@@ -68,7 +68,7 @@ added = sel - held
 # Exact current weight: real qty x today's close, renormalized across the held names.
 # No drift approximation needed - we have actual share counts.
 price_now_d = asof(px.index, as_of)
-p_now = px.loc[price_now_d, list(held)]
+p_now = px.loc[:price_now_d, list(held)].ffill().iloc[-1]  # last good close if today's is missing
 value_now = pd.Series({t: held_map[t]['qty'] for t in held}) * p_now
 w_now = value_now / value_now.sum()
 
