@@ -48,8 +48,9 @@ try:
     _now_by_tkr = {h['tkr']: h for h in _an.get('holdings_now', [])}
     try:
         _realised = round(sum(c.get('realised_pnl', 0) for c in json.load(open('actual_churns.json'))), 2)
+        _charges = round(sum(c.get('charges', 0) for c in json.load(open('actual_churns.json'))), 2)
     except FileNotFoundError:
-        _realised = 0
+        _realised = _charges = 0
     _holdings = []
     for h in _ah['holdings']:
         h = dict(h)
@@ -66,6 +67,7 @@ try:
         'book_date': _ah['entry_date'],
         'holdings': _holdings,
         'realised_pnl': _realised,
+        'charges': _charges,
     }
 except FileNotFoundError:
     pass
@@ -357,7 +359,7 @@ if (DATA.actual) {
   document.getElementById('actualLegend').style.display = '';
   document.getElementById('actualDesc').textContent =
     `Funded ${fmtDateLabel(A.entry_date)} — marked to market daily on real closes, alongside the paper strategy and Nifty Midcap 150 above.`
-    + (A.book_date !== A.entry_date ? ` Last rebalanced ${fmtDateLabel(A.book_date)}. Value and return include the ₹${Math.abs(Math.round(A.realised_pnl)).toLocaleString('en-IN')} ${A.realised_pnl < 0 ? 'loss' : 'gain'} already realised on sales and any uninvested cash, before trading charges. "Profit %" below is on shares still held, against their average cost.` : '');
+    + (A.book_date !== A.entry_date ? ` Last rebalanced ${fmtDateLabel(A.book_date)}. Value and return include the ₹${Math.abs(Math.round(A.realised_pnl)).toLocaleString('en-IN')} ${A.realised_pnl < 0 ? 'loss' : 'gain'} already realised on sales, any uninvested cash, and ₹${Math.round(A.charges).toLocaleString('en-IN')} of rebalance trading charges (charges on the original purchase are not included). "Profit %" below is on shares still held, against their average cost.` : '');
   document.getElementById('a-cost').textContent = '₹' + (A.cost_basis / 100000).toFixed(2) + 'L';
   const lastVal = A.value[A.value.length - 1];
   document.getElementById('a-value').textContent = '₹' + (lastVal / 100000).toFixed(2) + 'L';

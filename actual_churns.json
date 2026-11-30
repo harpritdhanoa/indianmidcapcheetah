@@ -160,7 +160,7 @@
   },
   {
     "churn_date": "2026-11-30",
-    "note": "Semi-annual rebalance. Cash is sale proceeds minus buys, before trading charges.",
+    "note": "Semi-annual rebalance. Cash is sale proceeds minus buys minus charges from the Zerodha virtual contract note.",
     "holdings": [
       {
         "tkr": "LAURUSLABS",
@@ -313,9 +313,10 @@
         "avg_price": 4829.0
       }
     ],
-    "cash": 4101.04,
+    "cash": 2982.99,
     "cash_in": 0,
     "cash_out": 0,
-    "realised_pnl": -72366.59
+    "realised_pnl": -72366.59,
+    "charges": 1118.05
   }
 ]
