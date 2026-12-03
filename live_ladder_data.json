@@ -1,34 +1,46 @@
 {
-  "as_of": "2026-12-02",
+  "as_of": "2026-12-03",
   "last_churn": "2026-11-30",
   "next_rebalance": "2027-05-31",
   "target_n": 30,
   "buffer_line": 36,
   "portfolio_size": 30,
-  "dropped_today": [],
-  "added_today": [],
+  "dropped_today": [
+    {
+      "tkr": "AIAENG",
+      "name": "AIA Engineering Ltd.",
+      "rank": 37
+    }
+  ],
+  "added_today": [
+    {
+      "tkr": "JSWINFRA",
+      "name": "JSW Infrastructure Ltd.",
+      "rank": 31
+    }
+  ],
   "screened_out": [
+    {
+      "tkr": "PAYTM",
+      "name": "One 97 Communications Ltd.",
+      "rank": 20,
+      "reasons": [
+        "net losses in 2/3 of last fiscal years"
+      ]
+    },
     {
       "tkr": "IDEA",
       "name": "Vodafone Idea Ltd.",
-      "rank": 18,
+      "rank": 24,
       "reasons": [
         "negative net worth (-35758 Cr as of FY2026-03-31)",
         "net losses in 2/3 of last fiscal years"
       ]
     },
     {
-      "tkr": "PAYTM",
-      "name": "One 97 Communications Ltd.",
-      "rank": 24,
-      "reasons": [
-        "net losses in 2/3 of last fiscal years"
-      ]
-    },
-    {
       "tkr": "GMRAIRPORT",
       "name": "GMR Airports Ltd.",
-      "rank": 63,
+      "rank": 55,
       "reasons": [
         "negative net worth (-2480 Cr as of FY2026-03-31)",
         "net losses in 2/3 of last fiscal years"
@@ -54,18 +66,18 @@
       "held": true,
       "tag": null,
       "w_target_pct": 8.47,
-      "w_now_pct": 8.66
+      "w_now_pct": 8.54
     },
     {
       "tkr": "MCX",
       "name": "Multi Commodity Exchange of India Ltd.",
       "rank_now": 2,
-      "d1w": 3,
+      "d1w": 1,
       "d1m": 1,
       "held": true,
       "tag": null,
       "w_target_pct": 5.72,
-      "w_now_pct": 5.64
+      "w_now_pct": 5.81
     },
     {
       "tkr": "AUROPHARMA",
@@ -76,13 +88,13 @@
       "held": true,
       "tag": null,
       "w_target_pct": 6.11,
-      "w_now_pct": 6.16
+      "w_now_pct": 6.29
     },
     {
       "tkr": "IPCALAB",
       "name": "Ipca Laboratories Ltd.",
       "rank_now": 4,
-      "d1w": -1,
+      "d1w": 1,
       "d1m": 5,
       "held": true,
       "tag": null,
@@ -90,32 +102,65 @@
       "w_now_pct": 2.41
     },
     {
-      "tkr": "FEDERALBNK",
-      "name": "Federal Bank Ltd.",
-      "rank_now": 5,
-      "d1w": -3,
-      "d1m": -3,
-      "held": true,
-      "tag": null,
-      "w_target_pct": 4.79,
-      "w_now_pct": 4.67
-    },
-    {
       "tkr": "APARINDS",
       "name": "Apar Industries Ltd.",
-      "rank_now": 6,
-      "d1w": 2,
-      "d1m": -2,
+      "rank_now": 5,
+      "d1w": 3,
+      "d1m": -1,
       "held": true,
       "tag": null,
       "w_target_pct": 2.37,
-      "w_now_pct": 2.49
+      "w_now_pct": 2.58
+    },
+    {
+      "tkr": "FEDERALBNK",
+      "name": "Federal Bank Ltd.",
+      "rank_now": 6,
+      "d1w": -4,
+      "d1m": -4,
+      "held": true,
+      "tag": null,
+      "w_target_pct": 4.79,
+      "w_now_pct": 4.54
+    },
+    {
+      "tkr": "NYKAA",
+      "name": "FSN E-Commerce Ventures Ltd.",
+      "rank_now": 7,
+      "d1w": 6,
+      "d1m": 8,
+      "held": true,
+      "tag": null,
+      "w_target_pct": 4.24,
+      "w_now_pct": 4.31
+    },
+    {
+      "tkr": "BHEL",
+      "name": "Bharat Heavy Electricals Ltd.",
+      "rank_now": 8,
+      "d1w": -2,
+      "d1m": -2,
+      "held": true,
+      "tag": null,
+      "w_target_pct": 6.35,
+      "w_now_pct": 6.48
+    },
+    {
+      "tkr": "MAHABANK",
+      "name": "Bank of Maharashtra",
+      "rank_now": 9,
+      "d1w": 3,
+      "d1m": 1,
+      "held": true,
+      "tag": null,
+      "w_target_pct": 3.57,
+      "w_now_pct": 3.51
     },
     {
       "tkr": "AJANTPHARM",
       "name": "Ajanta Pharmaceuticals Ltd.",
-      "rank_now": 7,
-      "d1w": 0,
+      "rank_now": 10,
+      "d1w": -3,
       "d1m": null,
       "held": true,
       "tag": null,
@@ -123,70 +168,37 @@
       "w_now_pct": 2.02
     },
     {
-      "tkr": "NYKAA",
-      "name": "FSN E-Commerce Ventures Ltd.",
-      "rank_now": 8,
-      "d1w": 7,
-      "d1m": 7,
+      "tkr": "RADICO",
+      "name": "Radico Khaitan Ltd",
+      "rank_now": 11,
+      "d1w": 0,
+      "d1m": -3,
       "held": true,
       "tag": null,
-      "w_target_pct": 4.24,
-      "w_now_pct": 4.28
-    },
-    {
-      "tkr": "MAHABANK",
-      "name": "Bank of Maharashtra",
-      "rank_now": 9,
-      "d1w": 2,
-      "d1m": 1,
-      "held": true,
-      "tag": null,
-      "w_target_pct": 3.57,
-      "w_now_pct": 3.6
-    },
-    {
-      "tkr": "BHEL",
-      "name": "Bharat Heavy Electricals Ltd.",
-      "rank_now": 10,
-      "d1w": -4,
-      "d1m": -4,
-      "held": true,
-      "tag": null,
-      "w_target_pct": 6.35,
-      "w_now_pct": 6.53
+      "w_target_pct": 2.62,
+      "w_now_pct": 2.52
     },
     {
       "tkr": "POWERINDIA",
       "name": "Hitachi Energy India Ltd.",
-      "rank_now": 11,
-      "d1w": -2,
-      "d1m": 0,
+      "rank_now": 12,
+      "d1w": -3,
+      "d1m": -1,
       "held": true,
       "tag": null,
       "w_target_pct": 5.28,
-      "w_now_pct": 5.34
+      "w_now_pct": 5.38
     },
     {
-      "tkr": "RADICO",
-      "name": "Radico Khaitan Ltd",
-      "rank_now": 12,
-      "d1w": 0,
-      "d1m": -4,
-      "held": true,
-      "tag": null,
-      "w_target_pct": 2.62,
-      "w_now_pct": 2.53
-    },
-    {
-      "tkr": "LLOYDSME",
-      "name": "Lloyds Metals And Energy Ltd.",
+      "tkr": "MARICO",
+      "name": "Marico Ltd.",
       "rank_now": 13,
-      "d1w": 0,
-      "d1m": 1,
+      "d1w": 17,
+      "d1m": 15,
       "held": true,
       "tag": null,
-      "w_target_pct": 3.34,
-      "w_now_pct": 3.27
+      "w_target_pct": 3.6,
+      "w_now_pct": 3.61
     },
     {
       "tkr": "BHARATFORG",
@@ -197,24 +209,24 @@
       "held": true,
       "tag": null,
       "w_target_pct": 3.48,
-      "w_now_pct": 3.36
+      "w_now_pct": 3.41
     },
     {
-      "tkr": "NATIONALUM",
-      "name": "National Aluminium Co. Ltd.",
+      "tkr": "LLOYDSME",
+      "name": "Lloyds Metals And Energy Ltd.",
       "rank_now": 15,
       "d1w": -1,
-      "d1m": -3,
+      "d1m": -1,
       "held": true,
       "tag": null,
-      "w_target_pct": 2.03,
-      "w_now_pct": 2.03
+      "w_target_pct": 3.34,
+      "w_now_pct": 3.27
     },
     {
       "tkr": "GLENMARK",
       "name": "Glenmark Pharmaceuticals Ltd.",
       "rank_now": 16,
-      "d1w": 3,
+      "d1w": 1,
       "d1m": 7,
       "held": true,
       "tag": null,
@@ -222,22 +234,88 @@
       "w_now_pct": 2.57
     },
     {
+      "tkr": "NATIONALUM",
+      "name": "National Aluminium Co. Ltd.",
+      "rank_now": 17,
+      "d1w": -2,
+      "d1m": -5,
+      "held": true,
+      "tag": null,
+      "w_target_pct": 2.03,
+      "w_now_pct": 2.01
+    },
+    {
       "tkr": "BSE",
       "name": "BSE Ltd.",
-      "rank_now": 17,
-      "d1w": 1,
-      "d1m": 1,
+      "rank_now": 18,
+      "d1w": 0,
+      "d1m": 0,
       "held": true,
       "tag": null,
       "w_target_pct": 5.75,
-      "w_now_pct": 5.7
+      "w_now_pct": 5.82
+    },
+    {
+      "tkr": "ANTHEM",
+      "name": "Anthem Biosciences Ltd.",
+      "rank_now": 19,
+      "d1w": 3,
+      "d1m": 13,
+      "held": true,
+      "tag": null,
+      "w_target_pct": 1.7,
+      "w_now_pct": 1.68
+    },
+    {
+      "tkr": "PAYTM",
+      "name": "One 97 Communications Ltd.",
+      "rank_now": 20,
+      "d1w": 0,
+      "d1m": -3,
+      "held": false,
+      "tag": "screened",
+      "w_target_pct": null,
+      "w_now_pct": null
+    },
+    {
+      "tkr": "SAIL",
+      "name": "Steel Authority of India Ltd.",
+      "rank_now": 21,
+      "d1w": -5,
+      "d1m": -2,
+      "held": true,
+      "tag": null,
+      "w_target_pct": 2.29,
+      "w_now_pct": 2.22
+    },
+    {
+      "tkr": "APLAPOLLO",
+      "name": "APL Apollo Tubes Ltd.",
+      "rank_now": 22,
+      "d1w": -1,
+      "d1m": 0,
+      "held": true,
+      "tag": null,
+      "w_target_pct": 1.39,
+      "w_now_pct": 1.38
+    },
+    {
+      "tkr": "FLUOROCHEM",
+      "name": "Gujarat Fluorochemicals Ltd.",
+      "rank_now": 23,
+      "d1w": 3,
+      "d1m": 8,
+      "held": true,
+      "tag": null,
+      "w_target_pct": 1.65,
+      "w_now_pct": 1.64
     },
     {
       "tkr": "IDEA",
       "name": "Vodafone Idea Ltd.",
-      "rank_now": 18,
-      "d1w": 8,
-      "d1m": -2,
+      "rank_now": 24,
+      "d1w": 1,
+      "d1m": -8,
       "held": false,
       "tag": "screened",
       "w_target_pct": null,
@@ -246,195 +324,96 @@
     {
       "tkr": "GVT&D",
       "name": "GE Vernova T&D India Ltd.",
-      "rank_now": 19,
-      "d1w": -2,
-      "d1m": 3,
+      "rank_now": 25,
+      "d1w": -6,
+      "d1m": -4,
       "held": true,
       "tag": null,
       "w_target_pct": 3.42,
-      "w_now_pct": 3.35
-    },
-    {
-      "tkr": "APLAPOLLO",
-      "name": "APL Apollo Tubes Ltd.",
-      "rank_now": 20,
-      "d1w": 1,
-      "d1m": 1,
-      "held": true,
-      "tag": null,
-      "w_target_pct": 1.39,
-      "w_now_pct": 1.43
-    },
-    {
-      "tkr": "ANTHEM",
-      "name": "Anthem Biosciences Ltd.",
-      "rank_now": 21,
-      "d1w": 1,
-      "d1m": 11,
-      "held": true,
-      "tag": null,
-      "w_target_pct": 1.7,
-      "w_now_pct": 1.68
-    },
-    {
-      "tkr": "SAIL",
-      "name": "Steel Authority of India Ltd.",
-      "rank_now": 22,
-      "d1w": -6,
-      "d1m": -3,
-      "held": true,
-      "tag": null,
-      "w_target_pct": 2.29,
-      "w_now_pct": 2.26
+      "w_now_pct": 3.38
     },
     {
       "tkr": "PHOENIXLTD",
       "name": "Phoenix Mills Ltd.",
-      "rank_now": 23,
-      "d1w": 5,
-      "d1m": 1,
+      "rank_now": 26,
+      "d1w": 2,
+      "d1m": -1,
       "held": true,
       "tag": null,
       "w_target_pct": 2.27,
-      "w_now_pct": 2.24
-    },
-    {
-      "tkr": "PAYTM",
-      "name": "One 97 Communications Ltd.",
-      "rank_now": 24,
-      "d1w": -4,
-      "d1m": -7,
-      "held": false,
-      "tag": "screened",
-      "w_target_pct": null,
-      "w_now_pct": null
-    },
-    {
-      "tkr": "MARICO",
-      "name": "Marico Ltd.",
-      "rank_now": 25,
-      "d1w": 4,
-      "d1m": 3,
-      "held": true,
-      "tag": null,
-      "w_target_pct": 3.6,
-      "w_now_pct": 3.57
-    },
-    {
-      "tkr": "ABCAPITAL",
-      "name": "Aditya Birla Capital Ltd.",
-      "rank_now": 26,
-      "d1w": -2,
-      "d1m": -6,
-      "held": true,
-      "tag": null,
-      "w_target_pct": 3.14,
-      "w_now_pct": 3.1
-    },
-    {
-      "tkr": "COFORGE",
-      "name": "Coforge Ltd.",
-      "rank_now": 27,
-      "d1w": 8,
-      "d1m": 6,
-      "held": true,
-      "tag": null,
-      "w_target_pct": 2.36,
-      "w_now_pct": 2.39
+      "w_now_pct": 2.21
     },
     {
       "tkr": "OFSS",
       "name": "Oracle Financial Services Software Ltd.",
-      "rank_now": 28,
-      "d1w": -5,
-      "d1m": 1,
-      "held": true,
-      "tag": null,
-      "w_target_pct": 2.64,
-      "w_now_pct": 2.69
-    },
-    {
-      "tkr": "FLUOROCHEM",
-      "name": "Gujarat Fluorochemicals Ltd.",
-      "rank_now": 29,
-      "d1w": -4,
+      "rank_now": 27,
+      "d1w": -3,
       "d1m": 2,
       "held": true,
       "tag": null,
-      "w_target_pct": 1.65,
-      "w_now_pct": 1.61
+      "w_target_pct": 2.64,
+      "w_now_pct": 2.62
     },
     {
-      "tkr": "AIAENG",
-      "name": "AIA Engineering Ltd.",
-      "rank_now": 30,
-      "d1w": 2,
-      "d1m": null,
+      "tkr": "ABCAPITAL",
+      "name": "Aditya Birla Capital Ltd.",
+      "rank_now": 28,
+      "d1w": -5,
+      "d1m": -8,
       "held": true,
       "tag": null,
-      "w_target_pct": 0.93,
-      "w_now_pct": 0.91
-    },
-    {
-      "tkr": "PETRONET",
-      "name": "Petronet LNG Ltd.",
-      "rank_now": 31,
-      "d1w": -1,
-      "d1m": null,
-      "held": false,
-      "tag": null,
-      "w_target_pct": null,
-      "w_now_pct": null
+      "w_target_pct": 3.14,
+      "w_now_pct": 3.07
     },
     {
       "tkr": "NAM-INDIA",
       "name": "Nippon Life India Asset Management Ltd.",
-      "rank_now": 32,
-      "d1w": 10,
-      "d1m": -6,
+      "rank_now": 29,
+      "d1w": 14,
+      "d1m": -3,
       "held": true,
       "tag": null,
       "w_target_pct": 1.54,
       "w_now_pct": 1.42
     },
     {
+      "tkr": "COFORGE",
+      "name": "Coforge Ltd.",
+      "rank_now": 30,
+      "d1w": -1,
+      "d1m": 3,
+      "held": true,
+      "tag": null,
+      "w_target_pct": 2.36,
+      "w_now_pct": 2.38
+    },
+    {
       "tkr": "JSWINFRA",
       "name": "JSW Infrastructure Ltd.",
-      "rank_now": 33,
-      "d1w": 4,
-      "d1m": 1,
+      "rank_now": 31,
+      "d1w": 2,
+      "d1m": 3,
       "held": false,
-      "tag": null,
+      "tag": "would_enter",
       "w_target_pct": null,
       "w_now_pct": null
     },
     {
       "tkr": "ASHOKLEY",
       "name": "Ashok Leyland Ltd.",
-      "rank_now": 34,
-      "d1w": 0,
-      "d1m": 4,
+      "rank_now": 32,
+      "d1w": 4,
+      "d1m": 6,
       "held": true,
       "tag": null,
       "w_target_pct": 2.07,
-      "w_now_pct": 2.05
+      "w_now_pct": 2.02
     },
     {
-      "tkr": "OIL",
-      "name": "Oil India Ltd.",
-      "rank_now": 35,
+      "tkr": "PETRONET",
+      "name": "Petronet LNG Ltd.",
+      "rank_now": 33,
       "d1w": -2,
-      "d1m": 7,
-      "held": false,
-      "tag": null,
-      "w_target_pct": null,
-      "w_now_pct": null
-    },
-    {
-      "tkr": "KPRMILL",
-      "name": "K.P.R. Mill Ltd.",
-      "rank_now": 36,
-      "d1w": 15,
       "d1m": null,
       "held": false,
       "tag": null,
@@ -444,20 +423,64 @@
     {
       "tkr": "INDUSINDBK",
       "name": "IndusInd Bank Ltd.",
-      "rank_now": 37,
-      "d1w": -10,
-      "d1m": -10,
+      "rank_now": 34,
+      "d1w": -7,
+      "d1m": -7,
       "held": false,
       "tag": null,
       "w_target_pct": null,
       "w_now_pct": null
     },
     {
-      "tkr": "INDUSTOWER",
-      "name": "Indus Towers Ltd.",
-      "rank_now": 38,
-      "d1w": -2,
+      "tkr": "KPRMILL",
+      "name": "K.P.R. Mill Ltd.",
+      "rank_now": 35,
+      "d1w": 14,
+      "d1m": null,
+      "held": false,
+      "tag": null,
+      "w_target_pct": null,
+      "w_now_pct": null
+    },
+    {
+      "tkr": "OIL",
+      "name": "Oil India Ltd.",
+      "rank_now": 36,
+      "d1w": -4,
       "d1m": 6,
+      "held": false,
+      "tag": null,
+      "w_target_pct": null,
+      "w_now_pct": null
+    },
+    {
+      "tkr": "AIAENG",
+      "name": "AIA Engineering Ltd.",
+      "rank_now": 37,
+      "d1w": -2,
+      "d1m": null,
+      "held": true,
+      "tag": "at_risk",
+      "w_target_pct": 0.93,
+      "w_now_pct": 0.89
+    },
+    {
+      "tkr": "LTTS",
+      "name": "L&T Technology Services Ltd.",
+      "rank_now": 38,
+      "d1w": 9,
+      "d1m": 57,
+      "held": false,
+      "tag": null,
+      "w_target_pct": null,
+      "w_now_pct": null
+    },
+    {
+      "tkr": "MEDANTA",
+      "name": "Global Health Ltd.",
+      "rank_now": 39,
+      "d1w": 32,
+      "d1m": 12,
       "held": false,
       "tag": null,
       "w_target_pct": null,
@@ -466,42 +489,9 @@
     {
       "tkr": "MANKIND",
       "name": "Mankind Pharma Ltd.",
-      "rank_now": 39,
-      "d1w": 35,
-      "d1m": 11,
-      "held": false,
-      "tag": null,
-      "w_target_pct": null,
-      "w_now_pct": null
-    },
-    {
-      "tkr": "LTTS",
-      "name": "L&T Technology Services Ltd.",
       "rank_now": 40,
-      "d1w": 13,
-      "d1m": 55,
-      "held": false,
-      "tag": null,
-      "w_target_pct": null,
-      "w_now_pct": null
-    },
-    {
-      "tkr": "POLYCAB",
-      "name": "Polycab India Ltd.",
-      "rank_now": 41,
-      "d1w": 0,
-      "d1m": 0,
-      "held": false,
-      "tag": null,
-      "w_target_pct": null,
-      "w_now_pct": null
-    },
-    {
-      "tkr": "INDIANB",
-      "name": "Indian Bank",
-      "rank_now": 42,
-      "d1w": -4,
-      "d1m": -6,
+      "d1w": 15,
+      "d1m": 10,
       "held": false,
       "tag": null,
       "w_target_pct": null,
@@ -510,9 +500,31 @@
     {
       "tkr": "PERSISTENT",
       "name": "Persistent Systems Ltd.",
+      "rank_now": 41,
+      "d1w": 1,
+      "d1m": -1,
+      "held": false,
+      "tag": null,
+      "w_target_pct": null,
+      "w_now_pct": null
+    },
+    {
+      "tkr": "POLYCAB",
+      "name": "Polycab India Ltd.",
+      "rank_now": 42,
+      "d1w": -4,
+      "d1m": -1,
+      "held": false,
+      "tag": null,
+      "w_target_pct": null,
+      "w_now_pct": null
+    },
+    {
+      "tkr": "LGEINDIA",
+      "name": "LG Electronics India Ltd.",
       "rank_now": 43,
       "d1w": 1,
-      "d1m": -3,
+      "d1m": null,
       "held": false,
       "tag": null,
       "w_target_pct": null,
@@ -522,8 +534,19 @@
       "tkr": "LUPIN",
       "name": "Lupin Ltd.",
       "rank_now": 44,
-      "d1w": -1,
+      "d1w": -5,
       "d1m": null,
+      "held": false,
+      "tag": null,
+      "w_target_pct": null,
+      "w_now_pct": null
+    },
+    {
+      "tkr": "INDUSTOWER",
+      "name": "Indus Towers Ltd.",
+      "rank_now": 45,
+      "d1w": -11,
+      "d1m": -1,
       "held": false,
       "tag": null,
       "w_target_pct": null,
@@ -532,20 +555,9 @@
     {
       "tkr": "AUBANK",
       "name": "AU Small Finance Bank Ltd.",
-      "rank_now": 45,
-      "d1w": -14,
-      "d1m": -32,
-      "held": false,
-      "tag": null,
-      "w_target_pct": null,
-      "w_now_pct": null
-    },
-    {
-      "tkr": "LGEINDIA",
-      "name": "LG Electronics India Ltd.",
       "rank_now": 46,
-      "d1w": 0,
-      "d1m": null,
+      "d1w": -5,
+      "d1m": -33,
       "held": false,
       "tag": null,
       "w_target_pct": null,
@@ -555,7 +567,7 @@
       "tkr": "MOTILALOFS",
       "name": "Motilal Oswal Financial Services Ltd.",
       "rank_now": 47,
-      "d1w": 3,
+      "d1w": 6,
       "d1m": -1,
       "held": false,
       "tag": null,
@@ -566,19 +578,8 @@
       "tkr": "KALYANKJIL",
       "name": "Kalyan Jewellers India Ltd.",
       "rank_now": 48,
-      "d1w": -9,
+      "d1w": -8,
       "d1m": -11,
-      "held": false,
-      "tag": null,
-      "w_target_pct": null,
-      "w_now_pct": null
-    },
-    {
-      "tkr": "BANKINDIA",
-      "name": "Bank of India",
-      "rank_now": 49,
-      "d1w": -9,
-      "d1m": -6,
       "held": false,
       "tag": null,
       "w_target_pct": null,
@@ -587,9 +588,20 @@
     {
       "tkr": "GLAXO",
       "name": "Glaxosmithkline Pharmaceuticals Ltd.",
+      "rank_now": 49,
+      "d1w": 13,
+      "d1m": -1,
+      "held": false,
+      "tag": null,
+      "w_target_pct": null,
+      "w_now_pct": null
+    },
+    {
+      "tkr": "INDIANB",
+      "name": "Indian Bank",
       "rank_now": 50,
-      "d1w": 15,
-      "d1m": -2,
+      "d1w": -13,
+      "d1m": -14,
       "held": false,
       "tag": null,
       "w_target_pct": null,
