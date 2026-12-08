@@ -103,7 +103,8 @@
     "2026-12-02",
     "2026-12-03",
     "2026-12-04",
-    "2026-12-07"
+    "2026-12-07",
+    "2026-12-08"
   ],
   "value": [
     1771594.02,
@@ -207,7 +208,8 @@
     1814497.78,
     1825538.24,
     1828742.02,
-    1840139.78
+    1840973.44,
+    1840973.44
   ],
   "holdings_now": [
     {
@@ -242,13 +244,13 @@
     },
     {
       "tkr": "FEDERALBNK",
-      "current_price": 355.9,
-      "profit_pct": 7.16
+      "current_price": 358.5,
+      "profit_pct": 7.94
     },
     {
       "tkr": "NYKAA",
-      "current_price": 355.05,
-      "profit_pct": 7.68
+      "current_price": 363.0,
+      "profit_pct": 10.1
     },
     {
       "tkr": "MARICO",
@@ -272,8 +274,8 @@
     },
     {
       "tkr": "LLOYDSME",
-      "current_price": 1513.7,
-      "profit_pct": -1.75
+      "current_price": 1512.8,
+      "profit_pct": -1.81
     },
     {
       "tkr": "ABCAPITAL",
@@ -292,13 +294,13 @@
     },
     {
       "tkr": "GLENMARK",
-      "current_price": 3015.6,
-      "profit_pct": 30.36
+      "current_price": 2977.0,
+      "profit_pct": 28.7
     },
     {
       "tkr": "APARINDS",
-      "current_price": 15567.0,
-      "profit_pct": 10.08
+      "current_price": 15424.0,
+      "profit_pct": 9.07
     },
     {
       "tkr": "COFORGE",
@@ -307,8 +309,8 @@
     },
     {
       "tkr": "IPCALAB",
-      "current_price": 1808.6,
-      "profit_pct": 3.69
+      "current_price": 1798.8,
+      "profit_pct": 3.13
     },
     {
       "tkr": "SAIL",
@@ -327,8 +329,8 @@
     },
     {
       "tkr": "AJANTPHARM",
-      "current_price": 3305.7,
-      "profit_pct": -1.77
+      "current_price": 3289.8,
+      "profit_pct": -2.24
     },
     {
       "tkr": "NATIONALUM",
