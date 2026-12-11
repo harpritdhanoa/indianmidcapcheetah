@@ -105,7 +105,9 @@
     "2026-12-04",
     "2026-12-07",
     "2026-12-08",
-    "2026-12-09"
+    "2026-12-09",
+    "2026-12-10",
+    "2026-12-11"
   ],
   "value": [
     1771594.02,
@@ -211,158 +213,160 @@
     1828742.02,
     1840973.44,
     1855471.73,
-    1858422.98
+    1857964.28,
+    1850873.01,
+    1847773.76
   ],
   "holdings_now": [
     {
       "tkr": "LAURUSLABS",
-      "current_price": 2750.0,
-      "profit_pct": 72.38
+      "current_price": 2740.0,
+      "profit_pct": 71.75
     },
     {
       "tkr": "BHEL",
-      "current_price": 428.75,
-      "profit_pct": 3.89
+      "current_price": 429.3,
+      "profit_pct": 4.02
     },
     {
       "tkr": "AUROPHARMA",
-      "current_price": 1890.7,
-      "profit_pct": 12.71
+      "current_price": 1865.3,
+      "profit_pct": 11.19
     },
     {
       "tkr": "BSE",
-      "current_price": 4114.5,
-      "profit_pct": 7.64
+      "current_price": 4039.0,
+      "profit_pct": 5.66
     },
     {
       "tkr": "MCX",
-      "current_price": 4146.9,
-      "profit_pct": 36.61
+      "current_price": 4100.0,
+      "profit_pct": 35.06
     },
     {
       "tkr": "POWERINDIA",
-      "current_price": 31100.0,
-      "profit_pct": -5.63
+      "current_price": 31550.0,
+      "profit_pct": -4.26
     },
     {
       "tkr": "FEDERALBNK",
-      "current_price": 353.6,
-      "profit_pct": 6.46
+      "current_price": 352.0,
+      "profit_pct": 5.98
     },
     {
       "tkr": "NYKAA",
-      "current_price": 381.4,
-      "profit_pct": 15.68
+      "current_price": 370.1,
+      "profit_pct": 12.25
     },
     {
       "tkr": "MARICO",
-      "current_price": 928.0,
-      "profit_pct": 9.62
+      "current_price": 938.5,
+      "profit_pct": 10.86
     },
     {
       "tkr": "MAHABANK",
-      "current_price": 105.7,
-      "profit_pct": 30.56
+      "current_price": 105.44,
+      "profit_pct": 30.24
     },
     {
       "tkr": "BHARATFORG",
-      "current_price": 1888.5,
-      "profit_pct": -11.58
+      "current_price": 1894.5,
+      "profit_pct": -11.29
     },
     {
       "tkr": "GVT&D",
-      "current_price": 4275.0,
-      "profit_pct": -6.74
+      "current_price": 4330.9,
+      "profit_pct": -5.52
     },
     {
       "tkr": "LLOYDSME",
-      "current_price": 1582.9,
-      "profit_pct": 2.74
+      "current_price": 1630.5,
+      "profit_pct": 5.83
     },
     {
       "tkr": "ABCAPITAL",
-      "current_price": 415.0,
-      "profit_pct": 2.29
+      "current_price": 409.3,
+      "profit_pct": 0.89
     },
     {
       "tkr": "OFSS",
-      "current_price": 9700.0,
-      "profit_pct": 1.99
+      "current_price": 9630.0,
+      "profit_pct": 1.25
     },
     {
       "tkr": "RADICO",
-      "current_price": 4718.0,
-      "profit_pct": 13.24
+      "current_price": 4680.0,
+      "profit_pct": 12.33
     },
     {
       "tkr": "GLENMARK",
-      "current_price": 3058.0,
-      "profit_pct": 32.2
+      "current_price": 2990.0,
+      "profit_pct": 29.26
     },
     {
       "tkr": "APARINDS",
-      "current_price": 15661.0,
-      "profit_pct": 10.74
+      "current_price": 15272.0,
+      "profit_pct": 7.99
     },
     {
       "tkr": "COFORGE",
-      "current_price": 2278.0,
-      "profit_pct": 12.61
+      "current_price": 2235.0,
+      "profit_pct": 10.48
     },
     {
       "tkr": "IPCALAB",
-      "current_price": 1845.4,
-      "profit_pct": 5.8
+      "current_price": 1808.4,
+      "profit_pct": 3.68
     },
     {
       "tkr": "SAIL",
-      "current_price": 162.25,
-      "profit_pct": -2.73
+      "current_price": 158.74,
+      "profit_pct": -4.83
     },
     {
       "tkr": "PHOENIXLTD",
-      "current_price": 2273.0,
-      "profit_pct": 0.15
+      "current_price": 2260.0,
+      "profit_pct": -0.42
     },
     {
       "tkr": "ASHOKLEY",
-      "current_price": 149.92,
-      "profit_pct": -4.59
+      "current_price": 148.85,
+      "profit_pct": -5.28
     },
     {
       "tkr": "AJANTPHARM",
-      "current_price": 3265.4,
-      "profit_pct": -2.96
+      "current_price": 3315.9,
+      "profit_pct": -1.46
     },
     {
       "tkr": "NATIONALUM",
-      "current_price": 307.45,
-      "profit_pct": -15.21
+      "current_price": 301.1,
+      "profit_pct": -16.96
     },
     {
       "tkr": "ANTHEM",
-      "current_price": 1041.8,
-      "profit_pct": 1.94
+      "current_price": 1025.6,
+      "profit_pct": 0.36
     },
     {
       "tkr": "FLUOROCHEM",
-      "current_price": 5411.1,
-      "profit_pct": 9.51
+      "current_price": 5536.8,
+      "profit_pct": 12.05
     },
     {
       "tkr": "NAM-INDIA",
-      "current_price": 1007.35,
-      "profit_pct": -16.44
+      "current_price": 1002.0,
+      "profit_pct": -16.89
     },
     {
       "tkr": "APLAPOLLO",
-      "current_price": 1615.2,
-      "profit_pct": 3.04
+      "current_price": 1613.0,
+      "profit_pct": 2.9
     },
     {
       "tkr": "AIAENG",
-      "current_price": 3223.4,
-      "profit_pct": -33.25
+      "current_price": 3154.9,
+      "profit_pct": -34.67
     }
   ]
 }
