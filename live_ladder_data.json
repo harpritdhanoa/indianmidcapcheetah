@@ -14,7 +14,7 @@
     {
       "tkr": "AIAENG",
       "name": "AIA Engineering Ltd.",
-      "rank": 94
+      "rank": 93
     }
   ],
   "added_today": [
@@ -76,7 +76,7 @@
       "held": true,
       "tag": null,
       "w_target_pct": 8.47,
-      "w_now_pct": 9.06
+      "w_now_pct": 9.12
     },
     {
       "tkr": "MCX",
@@ -87,7 +87,7 @@
       "held": true,
       "tag": null,
       "w_target_pct": 5.72,
-      "w_now_pct": 5.78
+      "w_now_pct": 5.75
     },
     {
       "tkr": "AUROPHARMA",
@@ -98,7 +98,7 @@
       "held": true,
       "tag": null,
       "w_target_pct": 6.11,
-      "w_now_pct": 6.17
+      "w_now_pct": 6.35
     },
     {
       "tkr": "FEDERALBNK",
@@ -109,7 +109,7 @@
       "held": true,
       "tag": null,
       "w_target_pct": 4.79,
-      "w_now_pct": 4.52
+      "w_now_pct": 4.44
     },
     {
       "tkr": "LENSKART",
@@ -131,7 +131,7 @@
       "held": true,
       "tag": null,
       "w_target_pct": 3.57,
-      "w_now_pct": 3.74
+      "w_now_pct": 3.69
     },
     {
       "tkr": "IPCALAB",
@@ -142,7 +142,7 @@
       "held": true,
       "tag": null,
       "w_target_pct": 2.33,
-      "w_now_pct": 2.35
+      "w_now_pct": 2.4
     },
     {
       "tkr": "GLENMARK",
@@ -153,7 +153,7 @@
       "held": true,
       "tag": null,
       "w_target_pct": 2.49,
-      "w_now_pct": 2.59
+      "w_now_pct": 2.61
     },
     {
       "tkr": "MARICO",
@@ -164,7 +164,7 @@
       "held": true,
       "tag": null,
       "w_target_pct": 3.6,
-      "w_now_pct": 3.56
+      "w_now_pct": 3.59
     },
     {
       "tkr": "ANTHEM",
@@ -186,7 +186,7 @@
       "held": true,
       "tag": null,
       "w_target_pct": 2.37,
-      "w_now_pct": 2.48
+      "w_now_pct": 2.41
     },
     {
       "tkr": "RADICO",
@@ -219,7 +219,7 @@
       "held": true,
       "tag": null,
       "w_target_pct": 4.24,
-      "w_now_pct": 4.31
+      "w_now_pct": 4.39
     },
     {
       "tkr": "AJANTPHARM",
@@ -230,7 +230,7 @@
       "held": true,
       "tag": null,
       "w_target_pct": 2.06,
-      "w_now_pct": 1.98
+      "w_now_pct": 2.01
     },
     {
       "tkr": "FLUOROCHEM",
@@ -241,7 +241,7 @@
       "held": true,
       "tag": null,
       "w_target_pct": 1.65,
-      "w_now_pct": 1.8
+      "w_now_pct": 1.83
     },
     {
       "tkr": "LLOYDSME",
@@ -252,7 +252,7 @@
       "held": true,
       "tag": null,
       "w_target_pct": 3.34,
-      "w_now_pct": 3.45
+      "w_now_pct": 3.41
     },
     {
       "tkr": "PETRONET",
@@ -274,7 +274,7 @@
       "held": true,
       "tag": null,
       "w_target_pct": 5.75,
-      "w_now_pct": 5.69
+      "w_now_pct": 5.76
     },
     {
       "tkr": "BHARATFORG",
@@ -285,7 +285,7 @@
       "held": true,
       "tag": null,
       "w_target_pct": 3.48,
-      "w_now_pct": 3.49
+      "w_now_pct": 3.52
     },
     {
       "tkr": "NAM-INDIA",
@@ -296,7 +296,7 @@
       "held": true,
       "tag": null,
       "w_target_pct": 1.54,
-      "w_now_pct": 1.47
+      "w_now_pct": 1.49
     },
     {
       "tkr": "MANKIND",
@@ -329,7 +329,7 @@
       "held": true,
       "tag": null,
       "w_target_pct": 2.27,
-      "w_now_pct": 2.21
+      "w_now_pct": 2.22
     },
     {
       "tkr": "GVT&D",
@@ -340,7 +340,7 @@
       "held": true,
       "tag": null,
       "w_target_pct": 3.42,
-      "w_now_pct": 3.29
+      "w_now_pct": 3.14
     },
     {
       "tkr": "POWERINDIA",
@@ -351,7 +351,7 @@
       "held": true,
       "tag": null,
       "w_target_pct": 5.28,
-      "w_now_pct": 5.13
+      "w_now_pct": 4.94
     },
     {
       "tkr": "ASHOKLEY",
@@ -362,7 +362,7 @@
       "held": true,
       "tag": null,
       "w_target_pct": 2.07,
-      "w_now_pct": 1.98
+      "w_now_pct": 2.0
     },
     {
       "tkr": "APLAPOLLO",
@@ -373,7 +373,7 @@
       "held": true,
       "tag": null,
       "w_target_pct": 1.39,
-      "w_now_pct": 1.4
+      "w_now_pct": 1.41
     },
     {
       "tkr": "NATIONALUM",
@@ -384,7 +384,7 @@
       "held": true,
       "tag": null,
       "w_target_pct": 2.03,
-      "w_now_pct": 1.97
+      "w_now_pct": 1.95
     },
     {
       "tkr": "KALYANKJIL",
@@ -406,7 +406,7 @@
       "held": true,
       "tag": null,
       "w_target_pct": 3.14,
-      "w_now_pct": 3.02
+      "w_now_pct": 3.0
     },
     {
       "tkr": "JSWINFRA",
@@ -439,7 +439,7 @@
       "held": true,
       "tag": null,
       "w_target_pct": 2.29,
-      "w_now_pct": 2.18
+      "w_now_pct": 2.17
     },
     {
       "tkr": "OFSS",
@@ -450,7 +450,7 @@
       "held": true,
       "tag": null,
       "w_target_pct": 2.64,
-      "w_now_pct": 2.61
+      "w_now_pct": 2.59
     },
     {
       "tkr": "IDEA",
@@ -494,7 +494,7 @@
       "held": true,
       "tag": "at_risk",
       "w_target_pct": 2.36,
-      "w_now_pct": 2.54
+      "w_now_pct": 2.58
     },
     {
       "tkr": "INDIANB",
@@ -620,13 +620,13 @@
     {
       "tkr": "AIAENG",
       "name": "AIA Engineering Ltd.",
-      "rank_now": 94,
-      "d1w": -29,
-      "d1m": -68,
+      "rank_now": 93,
+      "d1w": -28,
+      "d1m": -67,
       "held": true,
       "tag": "at_risk",
       "w_target_pct": 0.93,
-      "w_now_pct": 0.86
+      "w_now_pct": 0.85
     }
   ]
 }
