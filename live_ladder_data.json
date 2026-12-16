@@ -86,7 +86,7 @@
       "held": true,
       "tag": null,
       "w_target_pct": 8.47,
-      "w_now_pct": 9.4
+      "w_now_pct": 9.32
     },
     {
       "tkr": "MCX",
@@ -97,7 +97,7 @@
       "held": true,
       "tag": null,
       "w_target_pct": 5.72,
-      "w_now_pct": 5.64
+      "w_now_pct": 5.58
     },
     {
       "tkr": "LENSKART",
@@ -130,7 +130,7 @@
       "held": true,
       "tag": null,
       "w_target_pct": 3.57,
-      "w_now_pct": 3.32
+      "w_now_pct": 3.33
     },
     {
       "tkr": "AUROPHARMA",
@@ -141,7 +141,7 @@
       "held": true,
       "tag": null,
       "w_target_pct": 6.11,
-      "w_now_pct": 6.32
+      "w_now_pct": 6.34
     },
     {
       "tkr": "RADICO",
@@ -174,7 +174,7 @@
       "held": true,
       "tag": null,
       "w_target_pct": 6.35,
-      "w_now_pct": 6.35
+      "w_now_pct": 6.39
     },
     {
       "tkr": "GLENMARK",
@@ -207,7 +207,7 @@
       "held": true,
       "tag": null,
       "w_target_pct": 2.06,
-      "w_now_pct": 1.97
+      "w_now_pct": 1.99
     },
     {
       "tkr": "ANTHEM",
@@ -218,7 +218,7 @@
       "held": true,
       "tag": null,
       "w_target_pct": 1.7,
-      "w_now_pct": 1.69
+      "w_now_pct": 1.7
     },
     {
       "tkr": "NYKAA",
@@ -229,7 +229,7 @@
       "held": true,
       "tag": null,
       "w_target_pct": 4.24,
-      "w_now_pct": 4.38
+      "w_now_pct": 4.39
     },
     {
       "tkr": "MARICO",
@@ -240,7 +240,7 @@
       "held": true,
       "tag": null,
       "w_target_pct": 3.6,
-      "w_now_pct": 3.61
+      "w_now_pct": 3.63
     },
     {
       "tkr": "FLUOROCHEM",
@@ -251,7 +251,7 @@
       "held": true,
       "tag": null,
       "w_target_pct": 1.65,
-      "w_now_pct": 1.8
+      "w_now_pct": 1.81
     },
     {
       "tkr": "LLOYDSME",
@@ -262,7 +262,7 @@
       "held": true,
       "tag": null,
       "w_target_pct": 3.34,
-      "w_now_pct": 3.36
+      "w_now_pct": 3.35
     },
     {
       "tkr": "PAYTM",
@@ -295,7 +295,7 @@
       "held": true,
       "tag": null,
       "w_target_pct": 2.33,
-      "w_now_pct": 2.36
+      "w_now_pct": 2.35
     },
     {
       "tkr": "POWERINDIA",
@@ -306,7 +306,7 @@
       "held": true,
       "tag": null,
       "w_target_pct": 5.28,
-      "w_now_pct": 5.08
+      "w_now_pct": 5.09
     },
     {
       "tkr": "PETRONET",
@@ -328,7 +328,7 @@
       "held": true,
       "tag": null,
       "w_target_pct": 3.42,
-      "w_now_pct": 3.18
+      "w_now_pct": 3.19
     },
     {
       "tkr": "APLAPOLLO",
@@ -339,7 +339,7 @@
       "held": true,
       "tag": null,
       "w_target_pct": 1.39,
-      "w_now_pct": 1.37
+      "w_now_pct": 1.38
     },
     {
       "tkr": "PHOENIXLTD",
@@ -361,7 +361,7 @@
       "held": true,
       "tag": null,
       "w_target_pct": 5.75,
-      "w_now_pct": 5.76
+      "w_now_pct": 5.72
     },
     {
       "tkr": "ABCAPITAL",
@@ -372,7 +372,7 @@
       "held": true,
       "tag": null,
       "w_target_pct": 3.14,
-      "w_now_pct": 3.04
+      "w_now_pct": 3.05
     },
     {
       "tkr": "NAM-INDIA",
@@ -394,7 +394,7 @@
       "held": true,
       "tag": null,
       "w_target_pct": 3.48,
-      "w_now_pct": 3.61
+      "w_now_pct": 3.62
     },
     {
       "tkr": "MEDANTA",
@@ -416,7 +416,7 @@
       "held": true,
       "tag": null,
       "w_target_pct": 2.03,
-      "w_now_pct": 1.97
+      "w_now_pct": 1.96
     },
     {
       "tkr": "MANKIND",
@@ -449,7 +449,7 @@
       "held": true,
       "tag": null,
       "w_target_pct": 2.64,
-      "w_now_pct": 2.54
+      "w_now_pct": 2.56
     },
     {
       "tkr": "LINDEINDIA",
@@ -636,7 +636,7 @@
       "held": true,
       "tag": "at_risk",
       "w_target_pct": 0.93,
-      "w_now_pct": 0.86
+      "w_now_pct": 0.85
     }
   ]
 }
